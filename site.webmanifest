@@ -1,0 +1,14 @@
+{
+  "name": "Handpanowa Łódź",
+  "short_name": "Handpan Łódź",
+  "description": "Oddolna społeczność handpanowa w Łodzi — wspólne granie, jamy i spotkania.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F6EFE3",
+  "theme_color": "#16323F",
+  "lang": "pl",
+  "icons": [
+    { "src": "media/logo/favicon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "media/logo/favicon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

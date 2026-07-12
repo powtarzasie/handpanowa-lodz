@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>O nas — Handpanowa Łódź</title>
+<meta name="description" content="Kim jesteśmy i jak to u nas działa. Oddolna społeczność handpanowa w Łodzi: wartości, zasady wspólnej przestrzeni, składka grupowa i transparentność — spokojnie i po ludzku.">
+<meta name="theme-color" content="#16323F">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="media/logo/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="media/logo/favicon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:site_name" content="Handpanowa Łódź">
+<meta property="og:title" content="O nas — Handpanowa Łódź">
+<meta property="og:description" content="Kim jesteśmy i jak to u nas działa — wartości, zasady i składka grupowa. Spokojnie i po ludzku.">
+<meta property="og:image" content="https://powtarzasie.github.io/handpanowa-lodz/media/og/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://powtarzasie.github.io/handpanowa-lodz/media/og/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styl.css">
+</head>
+<body data-page="o-nas">
+<a class="skip-link" href="#main">Przejdź do treści</a>
+<div class="bloom bloom-1"></div>
+<div class="bloom bloom-2"></div>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap wrap-narrow">
+      <p class="breadcrumb reveal"><a href="index.html">Start</a> › O nas</p>
+      <span class="eyebrow reveal">Kim jesteśmy</span>
+      <h1 class="mt-2 reveal d1">Spokojnie, po ludzku,<br><span class="serif-italic text-grad">bez sztywnych regulaminów</span></h1>
+      <p class="lead mt-3 reveal d2" id="onas-czym"></p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:clamp(1rem,4vw,2rem)">
+    <div class="wrap wrap-narrow">
+      <div class="sec-head reveal"><span class="eyebrow">Po co jest ta grupa</span><h2>Cztery proste powody</h2></div>
+      <ul class="info-list reveal" id="onas-poco" style="font-size:1.1rem"></ul>
+    </div>
+  </section>
+
+  <section class="section section-deep">
+    <div class="wrap wrap-narrow">
+      <div class="sec-head reveal"><span class="eyebrow">Nasze zasady wspólnej przestrzeni</span><h2>Jak się u nas gra</h2></div>
+      <ul class="rules reveal" id="onas-zasady"></ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap wrap-narrow">
+      <div class="sec-head reveal"><span class="eyebrow">Ważne założenie</span><h2>Nie zarabiamy na graniu</h2></div>
+      <p class="lead reveal" id="onas-zalozenie"></p>
+      <div class="card reveal mt-4" style="border-left:4px solid var(--c-amber)">
+        <h3>Składka grupowa: <span class="text-grad" id="onas-kwota"></span></h3>
+        <p class="mt-2" id="onas-skladka-opis" style="color:var(--c-ink-soft)"></p>
+        <p class="mt-3" style="font-weight:600">Wspólna pula idzie na:</p>
+        <ul class="info-list mt-2" id="onas-naco"></ul>
+        <p class="mt-3" id="onas-obecnosc" style="color:var(--c-ink-soft)"></p>
+      </div>
+      <div class="split mt-4" style="align-items:start">
+        <div class="reveal"><h3>Transparentność</h3><p class="mt-2" id="onas-transparentnosc" style="color:var(--c-ink-soft)"></p></div>
+        <div class="reveal d2"><h3>Na dobre domknięcie</h3><p class="mt-2" id="onas-domkniecie" style="color:var(--c-ink-soft)"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-ink">
+    <div class="wrap wrap-narrow center">
+      <blockquote class="quote reveal" id="onas-krotko"></blockquote>
+      <p class="lead reveal d1 mt-3" id="onas-nowe" style="color:#CDBFA8;max-width:58ch;margin-inline:auto"></p>
+      <p class="mt-4 reveal d2"><a class="btn btn-primary btn-lg" href="dolacz.html">Dołącz do kręgu</a></p>
+    </div>
+  </section>
+</main>
+
+<script src="tresc/dane.js"></script>
+<script src="js/app.js"></script>
+<script>
+(function () {
+  if (!window.HL) return;
+  var o = HL.onas, U = HLu;
+  function set(id, txt) { var el = document.getElementById(id); if (el) el.innerHTML = U.todoify(txt || ""); }
+  set("onas-czym", o.czymJestem);
+  set("onas-zalozenie", o.zalozenie);
+  set("onas-transparentnosc", o.transparentnosc);
+  set("onas-domkniecie", o.domkniecie);
+  set("onas-nowe", o.nowe);
+  set("onas-krotko", o.krotko);
+  set("onas-kwota", o.skladka.kwota);
+  set("onas-skladka-opis", o.skladka.opis);
+  set("onas-obecnosc", o.skladka.obecnosc);
+  document.getElementById("onas-poco").innerHTML = o.poCo.map(function (p) { return "<li>" + U.esc(p) + "</li>"; }).join("");
+  document.getElementById("onas-naco").innerHTML = o.skladka.naCo.map(function (p) { return "<li>" + U.esc(p) + "</li>"; }).join("");
+  document.getElementById("onas-zasady").innerHTML = o.zasady.map(function (z) { return "<li>" + HL_ICONS.check + "<span>" + U.esc(z) + "</span></li>"; }).join("");
+  if (window.HL_reveal) window.HL_reveal();
+})();
+</script>
+</body>
+</html>

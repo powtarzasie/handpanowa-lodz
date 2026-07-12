@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nauka i D Kurd — Handpanowa Łódź</title>
+<meta name="description" content="Pracownia dźwięku: czym jest handpan i jak zacząć. Interaktywna mapa skali D Kurd, akordy, progresje i proste ćwiczenia — także do wspólnego grania.">
+<meta name="theme-color" content="#16323F">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="media/logo/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="media/logo/favicon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:site_name" content="Handpanowa Łódź">
+<meta property="og:title" content="Nauka i D Kurd — Handpanowa Łódź">
+<meta property="og:description" content="Interaktywna mapa skali D Kurd, akordy, progresje i proste ćwiczenia dla początkujących.">
+<meta property="og:image" content="https://powtarzasie.github.io/handpanowa-lodz/media/og/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://powtarzasie.github.io/handpanowa-lodz/media/og/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styl.css">
+</head>
+<body data-page="nauka">
+<a class="skip-link" href="#main">Przejdź do treści</a>
+<div class="bloom bloom-1"></div>
+<div class="bloom bloom-2"></div>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="breadcrumb reveal"><a href="index.html">Start</a> › Nauka</p>
+      <span class="eyebrow reveal">Pracownia dźwięku</span>
+      <h1 class="mt-2 reveal d1">Poznaj handpan <span class="serif-italic text-grad">od środka</span></h1>
+      <p class="lead mt-2 reveal d2" style="max-width:60ch">Krótko, ciepło i praktycznie: czym jest handpan, jak zacząć i co da się zagrać w skali D Kurd. Dotykaj, słuchaj i próbuj — najlepiej z instrumentem pod ręką.</p>
+    </div>
+  </section>
+
+  <!-- ABC HANDPANA -->
+  <section class="section" style="padding-top:clamp(1rem,4vw,2rem)">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="eyebrow">ABC</span><h2>Czym jest handpan?</h2><p class="lead" id="abc-lead"></p></div>
+      <div class="grid pillars" id="abc-points"></div>
+    </div>
+  </section>
+
+  <!-- D KURD LAB -->
+  <section class="section section-deep">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="eyebrow">Skala D Kurd</span><h2>Interaktywna mapa dźwięków</h2><p class="lead" id="dk-lead"></p></div>
+
+      <div class="handpan-lab reveal">
+        <p style="text-align:center;color:#CDBFA8;margin-bottom:.3rem">Strój: <b id="dk-stroj" style="color:#F6C89A"></b> · skala <b id="dk-skala" style="color:#F6C89A"></b></p>
+        <div class="handpan-stage" id="handpan-stage"></div>
+        <div class="hp-readout" id="hp-readout"><span style="color:#B9C7CD">Dotknij pola, aby poznać jego dźwięk i rolę.</span></div>
+        <div class="hp-controls">
+          <button id="sound-toggle" class="chip" aria-pressed="false">🔊 <span class="lbl">Dźwięk poglądowy: wyłączony</span></button>
+        </div>
+        <p class="sound-note">Dźwięk jest <b>syntetyczny (poglądowy)</b> — pomaga usłyszeć relacje między dźwiękami, ale nie jest nagraniem prawdziwego handpana. Prawdziwe nagrania pól można dodać później.<br>Na prawdziwym instrumencie pola sąsiednich dźwięków leżą naprzemiennie po lewej i prawej stronie, aby wygodnie grać gamę obiema rękami. Dokładny układ i liczba pól zależą od instrumentu.</p>
+      </div>
+
+      <p class="lead reveal mt-4" style="text-align:center;max-width:58ch;margin-inline:auto">Charakter skali: <span id="dk-charakter" style="font-style:italic"></span></p>
+    </div>
+  </section>
+
+  <!-- DWUDŹWIĘKI -->
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="eyebrow">Dwudźwięki i interwały</span><h2>Dwa dźwięki to jeszcze nie akord</h2><p class="lead" id="dk-dwud-opis"></p></div>
+      <div class="grid chord-grid" id="dk-dwudzwieki"></div>
+    </div>
+  </section>
+
+  <!-- AKORDY -->
+  <section class="section section-deep">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="eyebrow">Akordy (triady)</span><h2>Akordy z pól D Kurd</h2><p class="lead">Każdy z tych akordów da się zbudować z dostępnych dźwięków. Dotknij „Zagraj”, żeby zobaczyć go na mapie.</p></div>
+      <div class="grid chord-grid" id="dk-akordy"></div>
+      <p class="mt-3 reveal" id="dk-akordy-nota" style="color:var(--c-ink-soft);font-size:.95rem"></p>
+    </div>
+  </section>
+
+  <!-- PROGRESJE -->
+  <section class="section">
+    <div class="wrap wrap-narrow">
+      <div class="sec-head reveal"><span class="eyebrow">Progresje</span><h2>Cztery pętle na dobry początek</h2><p class="lead">Zapętlaj je spokojnie i improwizuj melodię na wierzchu. Dotknij ▶, żeby usłyszeć kolejność.</p></div>
+      <div class="prog-list" id="dk-progresje"></div>
+    </div>
+  </section>
+
+  <!-- ĆWICZENIA -->
+  <section class="section section-ink">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="eyebrow" style="color:#F6C89A">Ćwiczenia</span><h2>Od pierwszego dotknięcia do wspólnego jamu</h2><p class="lead" style="color:#CDBFA8">Krótkie rutyny na start, dla średnio zaawansowanych i na granie w kręgu.</p></div>
+      <div class="grid ex-grid" id="dk-cwiczenia"></div>
+    </div>
+  </section>
+
+  <!-- LINKI -->
+  <section class="section center">
+    <div class="wrap wrap-narrow">
+      <h2 class="reveal">Ucz się razem z nami</h2>
+      <p class="lead reveal d1" style="max-width:52ch;margin:1rem auto 0">Najlepiej gra się w towarzystwie. Zobacz nagrania z naszych ćwiczeń albo przyjdź na spotkanie.</p>
+      <div class="hero-cta mt-3 reveal d2" style="justify-content:center">
+        <a class="btn btn-primary btn-lg" href="galeria.html">Zobacz nagrania</a>
+        <a class="btn btn-ghost btn-lg" href="spotkania.html">Najbliższe spotkanie</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="tresc/dane.js"></script>
+<script src="js/app.js"></script>
+<script src="js/nauka.js"></script>
+</body>
+</html>

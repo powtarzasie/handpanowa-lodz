@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Handpanowa Łódź — wspólne granie na handpanie w Łodzi</title>
+<meta name="description" content="Oddolna, przyjazna społeczność handpanowa w Łodzi. Spotykamy się, gramy razem, improwizujemy i uczymy się nawzajem. Każdy poziom mile widziany — przyjdź posłuchać albo zagrać.">
+<meta name="theme-color" content="#16323F">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="media/logo/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="media/logo/favicon-180.png">
+<link rel="manifest" href="site.webmanifest">
+
+<!-- Social / Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:site_name" content="Handpanowa Łódź">
+<meta property="og:title" content="Handpanowa Łódź — wspólne granie na handpanie">
+<meta property="og:description" content="Oddolna, ciepła społeczność handpanowa w Łodzi. Gramy razem, improwizujemy i budujemy lokalny klimat wokół handpana.">
+<meta property="og:image" content="https://powtarzasie.github.io/handpanowa-lodz/media/og/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Handpanowa Łódź — wspólne granie na handpanie">
+<meta name="twitter:description" content="Oddolna, ciepła społeczność handpanowa w Łodzi. Gramy razem i budujemy lokalny klimat wokół handpana.">
+<meta name="twitter:image" content="https://powtarzasie.github.io/handpanowa-lodz/media/og/og.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="media/gen/hero.webp" media="(max-width: 899px)" fetchpriority="high">
+<link rel="preload" as="image" href="media/gen/hero-lg.webp" media="(min-width: 900px)" fetchpriority="high">
+<link rel="stylesheet" href="css/styl.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Handpanowa Łódź",
+  "description": "Oddolna społeczność handpanowa w Łodzi — wspólne granie, jamy i spotkania.",
+  "url": "",
+  "sameAs": ["https://www.youtube.com/channel/UCpeNsqcH2x_2y0pIHVfCixw"],
+  "areaServed": "Łódź, Polska"
+}
+</script>
+</head>
+<body data-page="start">
+<a class="skip-link" href="#main">Przejdź do treści</a>
+<div class="bloom bloom-1"></div>
+<div class="bloom bloom-2"></div>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Handpanowa Łódź">
+    <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+    <div class="wrap hero-inner">
+      <p class="eyebrow reveal">Oddolna społeczność handpanowa · Łódź</p>
+      <h1 class="display reveal d1">Handpan<br>gra się <span class="serif-italic text-grad">razem</span></h1>
+      <p class="lead hero-lead reveal d2">Spotykamy się w Łodzi, żeby wspólnie grać, improwizować i tworzyć ciepły klimat wokół tego instrumentu. Przyjdź posłuchać albo zagrać — u nas każdy poziom jest mile widziany.</p>
+      <div class="hero-cta reveal d3">
+        <a class="btn btn-primary btn-lg" href="#najblizsze">Najbliższe spotkanie</a>
+        <a class="btn btn-ghost btn-lg" href="dolacz.html">Jak dołączyć?</a>
+      </div>
+    </div>
+    <div class="hero-scroll" aria-hidden="true"><span class="dot"></span>przewiń</div>
+  </section>
+
+  <!-- NAJBLIŻSZE SPOTKANIE -->
+  <section class="section" id="najblizsze">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Kalendarz</span>
+        <h2>Zagrajmy razem — już wkrótce</h2>
+        <p class="lead">Planujemy spotkania z wyprzedzeniem, żeby jak najwięcej osób mogło dołączyć. Oto co przed nami.</p>
+      </div>
+      <div id="next-meeting"><!-- render: karta następnego spotkania --></div>
+      <p class="mt-3 reveal"><a class="btn btn-ghost" href="spotkania.html">Zobacz wszystkie spotkania <span class="sr-only">(przejdź do listy spotkań)</span></a></p>
+    </div>
+  </section>
+
+  <!-- CZYM JEST -->
+  <section class="section section-deep">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="eyebrow" style="justify-content:center">Kim jesteśmy</span>
+        <h2>Nie szkoła. Nie firma.<br><span class="serif-italic">Po prostu krąg ludzi.</span></h2>
+        <p class="lead">Handpanowa Łódź to grupa osób, które łączy handpan — chcemy razem grać, jamować i się spotykać. Wszystko opiera się na trzech rzeczach.</p>
+      </div>
+      <div class="grid pillars" id="pillars"><!-- render filary --></div>
+    </div>
+  </section>
+
+  <!-- SPOŁECZNOŚĆ / ZDJĘCIA -->
+  <section class="section">
+    <div class="wrap split">
+      <div class="reveal">
+        <span class="eyebrow">Klimat</span>
+        <h2 class="mt-2">Ciepło, luz i wspólny rytm</h2>
+        <p class="lead mt-2">U nas nie ma egzaminów ani presji. Jest handpan, ludzie i spokojne, życzliwe granie — w salonie, w parku, w kręgu. Szanujemy każdy poziom, od pierwszego dotknięcia instrumentu po zaawansowaną improwizację.</p>
+        <blockquote class="quote mt-3">Gramy, spotykamy się i dobrze się czujemy w swoim towarzystwie.</blockquote>
+        <p class="mt-3"><a class="btn btn-ghost" href="o-nas.html">Poznaj nasze zasady</a></p>
+      </div>
+      <div class="reveal d2">
+        <div class="gallery" style="columns:2">
+          <figure data-lightbox data-full="media/foto/spotkanie-7-a.webp" data-cap="Wspólne granie ze spotkania 7">
+            <img src="media/foto/spotkanie-7-a.md.webp" loading="lazy" alt="Trójka uczestników gra razem na handpanach przy banerze Handpanowej Łodzi">
+          </figure>
+          <figure data-lightbox data-full="media/foto/spotkanie-7-b.webp" data-cap="Domowy jam w gronie grupy">
+            <img src="media/foto/spotkanie-7-b.md.webp" loading="lazy" alt="Dwoje uczestników gra na handpanach w jasnym wnętrzu pełnym roślin">
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NAUKA / D KURD TEASER -->
+  <section class="section section-ink">
+    <div class="wrap split">
+      <div class="reveal">
+        <span class="eyebrow" style="color:#F6C89A">Nauka i inspiracja</span>
+        <h2 class="mt-2">Poznaj skalę <span class="serif-italic text-grad">D&nbsp;Kurd</span></h2>
+        <p class="lead mt-2" style="color:#CDBFA8">Ciepły, lekko melancholijny strój, od którego świetnie zacząć. Dotknij pól na interaktywnej mapie handpana, poznaj akordy, progresje i proste ćwiczenia — także takie do grania razem.</p>
+        <ul class="info-list mt-3" style="color:#E4D9C6">
+          <li>Interaktywna mapa dźwięków i Ding pośrodku</li>
+          <li>Akordy i progresje zbudowane z realnych pól</li>
+          <li>Ćwiczenia na start, dla średnich i na wspólny jam</li>
+        </ul>
+        <p class="mt-3"><a class="btn btn-primary" href="nauka.html">Wejdź do pracowni dźwięku <span aria-hidden="true">→</span></a></p>
+      </div>
+      <div class="reveal d2 center">
+        <img src="media/logo/logomark.webp" width="360" alt="" style="filter:drop-shadow(0 20px 40px rgba(0,0,0,.4));max-width:78%;margin:auto" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- FILMY / YOUTUBE -->
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Nagrania</span>
+        <h2>Zobacz i posłuchaj</h2>
+        <p class="lead">Filmy ze wspólnego grania i ćwiczeń. Kanał dopiero się rozkręca — subskrybuj, żeby rosnąć razem z nami.</p>
+      </div>
+      <div class="grid videos" id="video-list" data-render="2"><!-- render filmy --></div>
+    </div>
+  </section>
+
+  <!-- CTA DOŁĄCZ -->
+  <section class="section cta-band">
+    <div class="wrap center">
+      <div class="reveal" style="max-width:660px;margin:auto">
+        <span class="eyebrow" style="justify-content:center;color:#F6C89A">Dołącz</span>
+        <h2 class="mt-2">Przyjdź raz próbnie —<br><span class="serif-italic text-grad">bez zobowiązań</span></h2>
+        <p class="lead mt-2">Możesz przyjść, poczuć klimat i poznać ludzi. Jeśli spodoba Ci się ta forma, zostajesz w kręgu. Reszta to proste, uczciwe zasady.</p>
+        <div class="hero-cta mt-3" style="justify-content:center">
+          <a class="btn btn-primary btn-lg" href="dolacz.html">Chcę dołączyć</a>
+          <a class="btn btn-outline-light btn-lg" href="spotkania.html">Kiedy gramy?</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="tresc/dane.js"></script>
+<script src="js/app.js"></script>
+<script>
+/* render filary na stronie głównej */
+(function () {
+  var host = document.getElementById("pillars");
+  if (!host || !window.HL) return;
+  var ic = { spolecznosc: window.HL_ICONS.users, muzyka: window.HL_ICONS.music, relaks: window.HL_ICONS.relax };
+  host.innerHTML = (HL.grupa.filary || []).map(function (f, i) {
+    return '<article class="card pillar reveal d' + (i + 1) + '">' +
+      '<div class="ico">' + (ic[f.ikona] || window.HL_ICONS.spark) + "</div>" +
+      "<h3>" + HLu.esc(f.tytul) + "</h3><p>" + HLu.esc(f.opis) + "</p></article>";
+  }).join("");
+})();
+</script>
+</body>
+</html>

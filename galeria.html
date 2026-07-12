@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Galeria — Handpanowa Łódź</title>
+<meta name="description" content="Zdjęcia i nagrania ze wspólnego grania Handpanowej Łodzi. Prawdziwy klimat naszych spotkań, plakaty i filmy z YouTube.">
+<meta name="theme-color" content="#16323F">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="media/logo/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="media/logo/favicon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:site_name" content="Handpanowa Łódź">
+<meta property="og:title" content="Galeria — Handpanowa Łódź">
+<meta property="og:description" content="Zdjęcia i nagrania ze wspólnego grania — prawdziwy klimat naszych spotkań.">
+<meta property="og:image" content="https://powtarzasie.github.io/handpanowa-lodz/media/og/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://powtarzasie.github.io/handpanowa-lodz/media/og/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styl.css">
+</head>
+<body data-page="galeria">
+<a class="skip-link" href="#main">Przejdź do treści</a>
+<div class="bloom bloom-1"></div>
+<div class="bloom bloom-2"></div>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="breadcrumb reveal"><a href="index.html">Start</a> › Galeria</p>
+      <span class="eyebrow reveal">Nasz krąg w kadrze</span>
+      <h1 class="mt-2 reveal d1">Zdjęcia i nagrania <span class="serif-italic text-grad">ze wspólnego grania</span></h1>
+      <p class="lead mt-2 reveal d2" style="max-width:58ch">Prawdziwe momenty z naszych spotkań — bez pozowania, za to z handpanami, ludźmi i dobrym klimatem.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:clamp(1rem,4vw,2rem)">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="eyebrow">Zdjęcia</span><h2>Ze spotkań</h2></div>
+      <div class="gallery" id="gallery-photos"></div>
+    </div>
+  </section>
+
+  <section class="section section-deep">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="eyebrow">Nagrania</span><h2>Filmy z YouTube</h2><p class="lead">Ćwiczenia i wspólne granie. Kanał dopiero rośnie — subskrybuj, żeby być na bieżąco.</p></div>
+      <div class="grid videos" id="video-list" data-render="0"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="eyebrow">Plakaty</span><h2>Zapowiedzi spotkań</h2></div>
+      <div class="gallery" id="gallery-posters" style="columns:2"></div>
+    </div>
+  </section>
+</main>
+
+<script src="tresc/dane.js"></script>
+<script src="js/app.js"></script>
+<script>
+(function () {
+  if (!window.HL) return;
+  var U = HLu;
+  // Zdjęcia ze wszystkich spotkań
+  var photos = [];
+  (HL.spotkania || []).forEach(function (m) {
+    (m.zdjecia || []).forEach(function (z) { photos.push({ src: z.src, sm: z.sm || z.src, alt: z.alt || m.tytul, cap: (z.alt || m.tytul) }); });
+  });
+  var gp = document.getElementById("gallery-photos");
+  if (photos.length) {
+    gp.innerHTML = photos.map(function (p) {
+      return '<figure data-lightbox data-full="' + p.src + '" data-cap="' + U.esc(p.cap) + '"><img src="' + p.sm + '" loading="lazy" alt="' + U.esc(p.alt) + '"><figcaption>' + U.esc(p.cap) + "</figcaption></figure>";
+    }).join("");
+  } else {
+    gp.outerHTML = '<div class="yt-empty"><h3>Zdjęcia wkrótce</h3><p class="lead" style="margin:.6rem auto 0;max-width:40ch">Po najbliższym spotkaniu dodamy tu świeże kadry.</p></div>';
+  }
+
+  // Plakaty (ze spotkań + z organizacji, np. wybór miejscówek)
+  var posters = [];
+  (HL.spotkania || []).forEach(function (m) { if (m.plakat) posters.push({ src: m.plakat, sm: m.plakatSm || m.plakat, cap: m.tytul }); });
+  (HL.plakatyPlanowanie || []).forEach(function (p) { posters.push({ src: p.src, sm: p.sm || p.src, cap: p.cap }); });
+  var gpo = document.getElementById("gallery-posters");
+  gpo.innerHTML = posters.map(function (p) {
+    return '<figure data-lightbox data-full="' + p.src + '" data-cap="' + U.esc(p.cap) + '"><img src="' + p.sm + '" loading="lazy" alt="Plakat: ' + U.esc(p.cap) + '"><figcaption>' + U.esc(p.cap) + "</figcaption></figure>";
+  }).join("");
+
+  if (window.HL_initLightbox) window.HL_initLightbox();
+  if (window.HL_reveal) window.HL_reveal();
+})();
+</script>
+</body>
+</html>
